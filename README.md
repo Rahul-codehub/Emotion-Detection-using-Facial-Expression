@@ -1,6 +1,6 @@
 # Emotion Detection Using Facial Expression
 
-A mini Python project that detects human faces from a webcam and predicts facial emotions in real time using OpenCV and a CNN trained with TensorFlow/Keras.
+A Python project that detects human faces from a webcam and predicts facial emotions in real time using OpenCV and a CNN trained with TensorFlow/Keras.
 
 ## Features
 
